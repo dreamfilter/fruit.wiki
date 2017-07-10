@@ -1,0 +1,1 @@
+api service mgt 三个模块的调用，用hession 实现mgt到service的传输。
